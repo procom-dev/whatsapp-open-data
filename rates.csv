@@ -1,0 +1,609 @@
+currency,currency_name,market_id,market_name,is_region,marketing,utility,authentication,authentication_international
+USD,US dollar,AR,Argentina,false,0.0618,0.026,0.026,
+USD,US dollar,BR,Brazil,false,0.0625,0.0068,0.0068,
+USD,US dollar,CL,Chile,false,0.0889,0.02,0.02,
+USD,US dollar,CO,Colombia,false,0.0125,0.0008,0.0008,
+USD,US dollar,EG,Egypt,false,0.0644,0.0036,0.0036,0.065
+USD,US dollar,FR,France,false,0.0859,0.03,0.03,
+USD,US dollar,DE,Germany,false,0.1365,0.055,0.055,
+USD,US dollar,HK,Hong Kong,false,0.0732,0.026,0.026,
+USD,US dollar,HU,Hungary,false,0.086,0.035,0.035,
+USD,US dollar,IN,India,false,0.0118,0.0014,0.0014,0.0304
+USD,US dollar,ID,Indonesia,false,0.0411,0.025,0.025,0.136
+USD,US dollar,IL,Israel,false,0.0353,0.0053,0.0053,
+USD,US dollar,IT,Italy,false,0.0795,0.03,0.03,
+USD,US dollar,MY,Malaysia,false,0.086,0.014,0.014,0.0418
+USD,US dollar,MX,Mexico,false,0.0305,0.0085,0.0085,
+USD,US dollar,NL,Netherlands,false,0.1597,0.05,0.05,
+USD,US dollar,NG,Nigeria,false,0.0516,0.0067,0.0067,0.075
+USD,US dollar,PK,Pakistan,false,0.0473,0.01,0.01,0.075
+USD,US dollar,PE,Peru,false,0.0703,0.02,0.02,
+USD,US dollar,PL,Poland,false,0.0366,0.0122,0.0122,
+USD,US dollar,QA,Qatar,false,0.0341,0.012,0.012,
+USD,US dollar,RO,Romania,false,0.086,0.029,0.029,
+USD,US dollar,RU,Russia,false,0.0802,0.04,0.04,
+USD,US dollar,SA,Saudi Arabia,false,0.0501,0.0107,0.0107,0.0598
+USD,US dollar,SG,Singapore,false,0.0732,0.016,0.016,
+USD,US dollar,ZA,South Africa,false,0.0379,0.0076,0.0076,0.02
+USD,US dollar,ES,Spain,false,0.0707,0.02,0.02,
+USD,US dollar,TR,Turkey,false,0.0109,0.0009,0.0009,
+USD,US dollar,AE,United Arab Emirates,false,0.0499,0.0157,0.0157,0.051
+USD,US dollar,GB,United Kingdom,false,0.0635,0.022,0.022,
+USD,US dollar,NA,North America,true,0.025,0.0034,0.0034,
+USD,US dollar,AFRICA,Rest of Africa,true,0.0225,0.004,0.004,
+USD,US dollar,APAC,Rest of Asia Pacific,true,0.0732,0.0113,0.0113,
+USD,US dollar,CEE,Rest of Central & Eastern Europe,true,0.086,0.0212,0.0212,
+USD,US dollar,LATAM,Rest of Latin America,true,0.074,0.0113,0.0113,
+USD,US dollar,MIDEAST,Rest of Middle East,true,0.0341,0.0091,0.0091,
+USD,US dollar,WEUROPE,Rest of Western Europe,true,0.0592,0.0171,0.0171,
+USD,US dollar,OTHER,Other,true,0.0604,0.0077,0.0077,
+EUR,Euro,AR,Argentina,false,0.0512,0.0216,0.0216,
+EUR,Euro,BR,Brazil,false,0.0518,0.0056,0.0056,
+EUR,Euro,CL,Chile,false,0.0736,0.0166,0.0166,
+EUR,Euro,CO,Colombia,false,0.0104,0.0008,0.0008,
+EUR,Euro,EG,Egypt,false,0.0533,0.003,0.003,0.0538
+EUR,Euro,FR,France,false,0.0712,0.0248,0.0248,
+EUR,Euro,DE,Germany,false,0.1131,0.0456,0.0456,
+EUR,Euro,HK,Hong Kong,false,0.0606,0.0216,0.0216,
+EUR,Euro,HU,Hungary,false,0.0712,0.0289,0.0289,
+EUR,Euro,IN,India,false,0.0099,0.0012,0.0012,0.0252
+EUR,Euro,ID,Indonesia,false,0.0341,0.0208,0.0208,0.1129
+EUR,Euro,IL,Israel,false,0.0292,0.0044,0.0044,
+EUR,Euro,IT,Italy,false,0.0658,0.0248,0.0248,
+EUR,Euro,MY,Malaysia,false,0.0712,0.0116,0.0116,0.0346
+EUR,Euro,MX,Mexico,false,0.0253,0.0071,0.0071,
+EUR,Euro,NL,Netherlands,false,0.1323,0.0414,0.0414,
+EUR,Euro,NG,Nigeria,false,0.0428,0.0056,0.0056,0.0622
+EUR,Euro,PK,Pakistan,false,0.0392,0.0083,0.0083,0.0622
+EUR,Euro,PE,Peru,false,0.0582,0.0166,0.0166,
+EUR,Euro,PL,Poland,false,0.0303,0.0101,0.0101,
+EUR,Euro,QA,Qatar,false,0.0282,0.0099,0.0099,
+EUR,Euro,RO,Romania,false,0.0712,0.0239,0.0239,
+EUR,Euro,RU,Russia,false,0.0664,0.0331,0.0331,
+EUR,Euro,SA,Saudi Arabia,false,0.0414,0.0088,0.0088,0.0495
+EUR,Euro,SG,Singapore,false,0.0606,0.0133,0.0133,
+EUR,Euro,ZA,South Africa,false,0.0314,0.0063,0.0063,0.0166
+EUR,Euro,ES,Spain,false,0.0585,0.0166,0.0166,
+EUR,Euro,TR,Turkey,false,0.009,0.0007,0.0007,
+EUR,Euro,AE,United Arab Emirates,false,0.0415,0.013,0.013,0.0421
+EUR,Euro,GB,United Kingdom,false,0.0526,0.0182,0.0182,
+EUR,Euro,NA,North America,true,0.0207,0.0028,0.0028,
+EUR,Euro,AFRICA,Rest of Africa,true,0.0186,0.0033,0.0033,
+EUR,Euro,APAC,Rest of Asia Pacific,true,0.0606,0.0094,0.0094,
+EUR,Euro,CEE,Rest of Central & Eastern Europe,true,0.0712,0.0175,0.0175,
+EUR,Euro,LATAM,Rest of Latin America,true,0.0612,0.0094,0.0094,
+EUR,Euro,MIDEAST,Rest of Middle East,true,0.0282,0.0075,0.0075,
+EUR,Euro,WEUROPE,Rest of Western Europe,true,0.049,0.0142,0.0142,
+EUR,Euro,OTHER,Other,true,0.05,0.0064,0.0064,
+GBP,Pound sterling,AR,Argentina,false,0.0445,0.0188,0.0188,
+GBP,Pound sterling,BR,Brazil,false,0.0451,0.0049,0.0049,
+GBP,Pound sterling,CL,Chile,false,0.0641,0.0144,0.0144,
+GBP,Pound sterling,CO,Colombia,false,0.009,0.0004,0.0004,
+GBP,Pound sterling,EG,Egypt,false,0.0464,0.0026,0.0026,0.0469
+GBP,Pound sterling,FR,France,false,0.062,0.0216,0.0216,
+GBP,Pound sterling,DE,Germany,false,0.0985,0.0397,0.0397,
+GBP,Pound sterling,HK,Hong Kong,false,0.0528,0.0189,0.0189,
+GBP,Pound sterling,HU,Hungary,false,0.062,0.0251,0.0251,
+GBP,Pound sterling,IN,India,false,0.0086,0.001,0.001,0.0219
+GBP,Pound sterling,ID,Indonesia,false,0.0297,0.018,0.018,0.0979
+GBP,Pound sterling,IL,Israel,false,0.0254,0.0038,0.0038,
+GBP,Pound sterling,IT,Italy,false,0.0573,0.0216,0.0216,
+GBP,Pound sterling,MY,Malaysia,false,0.062,0.0101,0.0101,0.0302
+GBP,Pound sterling,MX,Mexico,false,0.0221,0.0062,0.0062,
+GBP,Pound sterling,NL,Netherlands,false,0.1152,0.0361,0.0361,
+GBP,Pound sterling,NG,Nigeria,false,0.0372,0.0048,0.0048,0.0541
+GBP,Pound sterling,PK,Pakistan,false,0.0341,0.0072,0.0072,0.0541
+GBP,Pound sterling,PE,Peru,false,0.0507,0.0144,0.0144,
+GBP,Pound sterling,PL,Poland,false,0.0261,0.0087,0.0087,
+GBP,Pound sterling,QA,Qatar,false,0.0246,0.0086,0.0086,
+GBP,Pound sterling,RO,Romania,false,0.062,0.0208,0.0208,
+GBP,Pound sterling,RU,Russia,false,0.0578,0.0288,0.0288,
+GBP,Pound sterling,SA,Saudi Arabia,false,0.036,0.0077,0.0077,0.0431
+GBP,Pound sterling,SG,Singapore,false,0.0528,0.0116,0.0116,
+GBP,Pound sterling,ZA,South Africa,false,0.0273,0.0055,0.0055,0.0144
+GBP,Pound sterling,ES,Spain,false,0.0509,0.0144,0.0144,
+GBP,Pound sterling,TR,Turkey,false,0.0078,0.0006,0.0006,
+GBP,Pound sterling,AE,United Arab Emirates,false,0.036,0.0113,0.0113,0.0367
+GBP,Pound sterling,GB,United Kingdom,false,0.0458,0.0159,0.0159,
+GBP,Pound sterling,NA,North America,true,0.018,0.0025,0.0025,
+GBP,Pound sterling,AFRICA,Rest of Africa,true,0.0162,0.0029,0.0029,
+GBP,Pound sterling,APAC,Rest of Asia Pacific,true,0.0528,0.0082,0.0082,
+GBP,Pound sterling,CEE,Rest of Central & Eastern Europe,true,0.062,0.0152,0.0152,
+GBP,Pound sterling,LATAM,Rest of Latin America,true,0.0534,0.0081,0.0081,
+GBP,Pound sterling,MIDEAST,Rest of Middle East,true,0.0246,0.0065,0.0065,
+GBP,Pound sterling,WEUROPE,Rest of Western Europe,true,0.0427,0.0123,0.0123,
+GBP,Pound sterling,OTHER,Other,true,0.0435,0.0056,0.0056,
+INR,Indian rupee,AR,Argentina,false,4.5293,1.9062,1.9062,
+INR,Indian rupee,BR,Brazil,false,4.5808,0.4984,0.4984,
+INR,Indian rupee,CL,Chile,false,6.5135,1.4654,1.4654,
+INR,Indian rupee,CO,Colombia,false,0.9161,0.0588,0.0588,
+INR,Indian rupee,EG,Egypt,false,4.7191,0.2639,0.2639,4.7668
+INR,Indian rupee,FR,France,false,6.299,2.1994,2.1994,
+INR,Indian rupee,DE,Germany,false,10.0073,4.0322,4.0322,
+INR,Indian rupee,HK,Hong Kong,false,5.3664,1.9056,1.9056,
+INR,Indian rupee,HU,Hungary,false,6.2997,2.5583,2.5583,
+INR,Indian rupee,IN,India,false,0.8631,0.115,0.115,2.4971
+INR,Indian rupee,ID,Indonesia,false,3.0111,1.8316,1.8316,9.9638
+INR,Indian rupee,IL,Israel,false,2.5871,0.3885,0.3885,
+INR,Indian rupee,IT,Italy,false,5.8206,2.1974,2.1974,
+INR,Indian rupee,MY,Malaysia,false,6.3037,1.0262,1.0262,3.0639
+INR,Indian rupee,MX,Mexico,false,2.2357,0.6226,0.6226,
+INR,Indian rupee,NL,Netherlands,false,11.7078,3.6656,3.6656,
+INR,Indian rupee,NG,Nigeria,false,3.7851,0.4915,0.4915,5.5035
+INR,Indian rupee,PK,Pakistan,false,3.4683,0.7333,0.7333,5.5035
+INR,Indian rupee,PE,Peru,false,5.1536,1.4662,1.4662,
+INR,Indian rupee,PL,Poland,false,2.6754,0.8918,0.8918,
+INR,Indian rupee,QA,Qatar,false,2.4993,0.8789,0.8789,
+INR,Indian rupee,RO,Romania,false,6.2997,2.1197,2.1197,
+INR,Indian rupee,RU,Russia,false,5.8767,2.9311,2.9311,
+INR,Indian rupee,SA,Saudi Arabia,false,3.6621,0.7834,0.7834,4.3871
+INR,Indian rupee,SG,Singapore,false,5.3664,1.1727,1.1727,
+INR,Indian rupee,ZA,South Africa,false,2.7821,0.5579,0.5579,1.4681
+INR,Indian rupee,ES,Spain,false,5.1801,1.4648,1.4648,
+INR,Indian rupee,TR,Turkey,false,0.7989,0.066,0.066,
+INR,Indian rupee,AE,United Arab Emirates,false,3.6613,1.1509,1.1509,3.7342
+INR,Indian rupee,GB,United Kingdom,false,4.6496,1.6122,1.6122,
+INR,Indian rupee,NA,North America,true,1.8313,0.2491,0.2491,
+INR,Indian rupee,AFRICA,Rest of Africa,true,1.6497,0.293,0.293,
+INR,Indian rupee,APAC,Rest of Asia Pacific,true,5.3664,0.8282,0.8282,
+INR,Indian rupee,CEE,Rest of Central & Eastern Europe,true,6.2997,1.5496,1.5496,
+INR,Indian rupee,LATAM,Rest of Latin America,true,5.4207,0.8278,0.8278,
+INR,Indian rupee,MIDEAST,Rest of Middle East,true,2.4993,0.6665,0.6665,
+INR,Indian rupee,WEUROPE,Rest of Western Europe,true,4.3378,1.2516,1.2516,
+INR,Indian rupee,OTHER,Other,true,4.4248,0.5641,0.5641,
+IDR,Indonesian rupiah,AR,Argentina,false,881.95,371.19,371.19,
+IDR,Indonesian rupiah,BR,Brazil,false,891.98,97.05,97.05,
+IDR,Indonesian rupiah,CL,Chile,false,1268.36,285.34,285.34,
+IDR,Indonesian rupiah,CO,Colombia,false,178.4,11.4,11.4,
+IDR,Indonesian rupiah,EG,Egypt,false,918.92,51.38,51.38,928.22
+IDR,Indonesian rupiah,FR,France,false,1226.58,428.27,428.27,
+IDR,Indonesian rupiah,DE,Germany,false,1948.66,785.17,785.17,
+IDR,Indonesian rupiah,HK,Hong Kong,false,1044.97,371.06,371.06,
+IDR,Indonesian rupiah,HU,Hungary,false,1226.72,498.17,498.17,
+IDR,Indonesian rupiah,IN,India,false,168.05,19.97,19.97,433.68
+IDR,Indonesian rupiah,ID,Indonesia,false,586.33,356.65,356.65,1940.13
+IDR,Indonesian rupiah,IL,Israel,false,503.79,75.64,75.64,
+IDR,Indonesian rupiah,IT,Italy,false,1133.39,427.89,427.89,
+IDR,Indonesian rupiah,MY,Malaysia,false,1227.49,199.82,199.82,596.63
+IDR,Indonesian rupiah,MX,Mexico,false,435.34,121.24,121.24,
+IDR,Indonesian rupiah,NL,Netherlands,false,2279.8,713.78,713.78,
+IDR,Indonesian rupiah,NG,Nigeria,false,737.05,95.7,95.7,1071.67
+IDR,Indonesian rupiah,PK,Pakistan,false,675.37,142.78,142.78,1071.67
+IDR,Indonesian rupiah,PE,Peru,false,1003.55,285.5,285.5,
+IDR,Indonesian rupiah,PL,Poland,false,520.95,173.65,173.65,
+IDR,Indonesian rupiah,QA,Qatar,false,486.68,171.14,171.14,
+IDR,Indonesian rupiah,RO,Romania,false,1226.72,412.77,412.77,
+IDR,Indonesian rupiah,RU,Russia,false,1144.36,570.75,570.75,
+IDR,Indonesian rupiah,SA,Saudi Arabia,false,713.11,152.54,152.54,854.24
+IDR,Indonesian rupiah,SG,Singapore,false,1044.97,228.35,228.35,
+IDR,Indonesian rupiah,ZA,South Africa,false,541.75,108.64,108.64,285.89
+IDR,Indonesian rupiah,ES,Spain,false,1008.68,285.24,285.24,
+IDR,Indonesian rupiah,TR,Turkey,false,155.56,12.84,12.84,
+IDR,Indonesian rupiah,AE,United Arab Emirates,false,712.95,224.11,224.11,727.12
+IDR,Indonesian rupiah,GB,United Kingdom,false,905.41,313.93,313.93,
+IDR,Indonesian rupiah,NA,North America,true,356.6,48.5,48.5,
+IDR,Indonesian rupiah,AFRICA,Rest of Africa,true,321.24,57.06,57.06,
+IDR,Indonesian rupiah,APAC,Rest of Asia Pacific,true,1044.97,161.27,161.27,
+IDR,Indonesian rupiah,CEE,Rest of Central & Eastern Europe,true,1226.72,301.75,301.75,
+IDR,Indonesian rupiah,LATAM,Rest of Latin America,true,1055.54,161.18,161.18,
+IDR,Indonesian rupiah,MIDEAST,Rest of Middle East,true,486.68,129.78,129.78,
+IDR,Indonesian rupiah,WEUROPE,Rest of Western Europe,true,844.68,243.72,243.72,
+IDR,Indonesian rupiah,OTHER,Other,true,861.62,109.84,109.84,
+BRL,Brazilian real,AR,Argentina,false,0.3181,0.1338,0.1338,
+BRL,Brazilian real,BR,Brazil,false,0.3217,0.035,0.035,
+BRL,Brazilian real,CL,Chile,false,0.4576,0.1029,0.1029,
+BRL,Brazilian real,CO,Colombia,false,0.0643,0.0041,0.0041,
+BRL,Brazilian real,EG,Egypt,false,0.3315,0.0185,0.0185,0.3346
+BRL,Brazilian real,FR,France,false,0.4421,0.1544,0.1544,
+BRL,Brazilian real,DE,Germany,false,0.7026,0.2831,0.2831,
+BRL,Brazilian real,HK,Hong Kong,false,0.3768,0.1338,0.1338,
+BRL,Brazilian real,HU,Hungary,false,0.4427,0.1801,0.1801,
+BRL,Brazilian real,IN,India,false,0.0607,0.0072,0.0072,0.1565
+BRL,Brazilian real,ID,Indonesia,false,0.2115,0.1287,0.1287,0.7
+BRL,Brazilian real,IL,Israel,false,0.1817,0.0273,0.0273,
+BRL,Brazilian real,IT,Italy,false,0.4092,0.1544,0.1544,
+BRL,Brazilian real,MY,Malaysia,false,0.4427,0.0721,0.0721,0.2151
+BRL,Brazilian real,MX,Mexico,false,0.157,0.0438,0.0438,
+BRL,Brazilian real,NL,Netherlands,false,0.822,0.2574,0.2574,
+BRL,Brazilian real,NG,Nigeria,false,0.2656,0.0345,0.0345,0.386
+BRL,Brazilian real,PK,Pakistan,false,0.2435,0.0515,0.0515,0.386
+BRL,Brazilian real,PE,Peru,false,0.3618,0.1029,0.1029,
+BRL,Brazilian real,PL,Poland,false,0.1884,0.0628,0.0628,
+BRL,Brazilian real,QA,Qatar,false,0.1755,0.0618,0.0618,
+BRL,Brazilian real,RO,Romania,false,0.4427,0.1493,0.1493,
+BRL,Brazilian real,RU,Russia,false,0.4128,0.2059,0.2059,
+BRL,Brazilian real,SA,Saudi Arabia,false,0.2579,0.0551,0.0551,0.3078
+BRL,Brazilian real,SG,Singapore,false,0.3768,0.0824,0.0824,
+BRL,Brazilian real,ZA,South Africa,false,0.1951,0.0391,0.0391,0.1029
+BRL,Brazilian real,ES,Spain,false,0.3639,0.1029,0.1029,
+BRL,Brazilian real,TR,Turkey,false,0.0561,0.0046,0.0046,
+BRL,Brazilian real,AE,United Arab Emirates,false,0.2568,0.0808,0.0808,0.2625
+BRL,Brazilian real,GB,United Kingdom,false,0.3268,0.1132,0.1132,
+BRL,Brazilian real,NA,North America,true,0.1287,0.0175,0.0175,
+BRL,Brazilian real,AFRICA,Rest of Africa,true,0.1158,0.0206,0.0206,
+BRL,Brazilian real,APAC,Rest of Asia Pacific,true,0.3768,0.0582,0.0582,
+BRL,Brazilian real,CEE,Rest of Central & Eastern Europe,true,0.4427,0.1091,0.1091,
+BRL,Brazilian real,LATAM,Rest of Latin America,true,0.3809,0.0582,0.0582,
+BRL,Brazilian real,MIDEAST,Rest of Middle East,true,0.1755,0.0468,0.0468,
+BRL,Brazilian real,WEUROPE,Rest of Western Europe,true,0.3047,0.088,0.088,
+BRL,Brazilian real,OTHER,Other,true,0.3109,0.0396,0.0396,
+MXN,Mexican peso,AR,Argentina,false,1.1375,0.4786,0.4786,
+MXN,Mexican peso,BR,Brazil,false,1.1504,0.1252,0.1252,
+MXN,Mexican peso,CL,Chile,false,1.6363,0.3681,0.3681,
+MXN,Mexican peso,CO,Colombia,false,0.2301,0.0147,0.0147,
+MXN,Mexican peso,EG,Egypt,false,1.1853,0.0663,0.0663,1.1964
+MXN,Mexican peso,FR,France,false,1.5811,0.5522,0.5522,
+MXN,Mexican peso,DE,Germany,false,2.5124,1.0123,1.0123,
+MXN,Mexican peso,HK,Hong Kong,false,1.3473,0.4786,0.4786,
+MXN,Mexican peso,HU,Hungary,false,1.5829,0.6442,0.6442,
+MXN,Mexican peso,IN,India,false,0.2172,0.0258,0.0258,0.5596
+MXN,Mexican peso,ID,Indonesia,false,0.7565,0.4602,0.4602,2.5032
+MXN,Mexican peso,IL,Israel,false,0.6497,0.0976,0.0976,
+MXN,Mexican peso,IT,Italy,false,1.4627,0.5522,0.5522,
+MXN,Mexican peso,MY,Malaysia,false,1.5829,0.2577,0.2577,0.7694
+MXN,Mexican peso,MX,Mexico,false,0.5614,0.1565,0.1565,
+MXN,Mexican peso,NL,Netherlands,false,2.9394,0.9203,0.9203,
+MXN,Mexican peso,NG,Nigeria,false,0.9497,0.1233,0.1233,1.3805
+MXN,Mexican peso,PK,Pakistan,false,0.8706,0.1841,0.1841,1.3805
+MXN,Mexican peso,PE,Peru,false,1.2939,0.3681,0.3681,
+MXN,Mexican peso,PL,Poland,false,0.6735,0.2245,0.2245,
+MXN,Mexican peso,QA,Qatar,false,0.6276,0.2209,0.2209,
+MXN,Mexican peso,RO,Romania,false,1.5829,0.5338,0.5338,
+MXN,Mexican peso,RU,Russia,false,1.4762,0.7362,0.7362,
+MXN,Mexican peso,SA,Saudi Arabia,false,0.9213,0.1969,0.1969,1.1007
+MXN,Mexican peso,SG,Singapore,false,1.3473,0.2945,0.2945,
+MXN,Mexican peso,ZA,South Africa,false,0.6976,0.1399,0.1399,0.3681
+MXN,Mexican peso,ES,Spain,false,1.3018,0.3681,0.3681,
+MXN,Mexican peso,TR,Turkey,false,0.2006,0.0166,0.0166,
+MXN,Mexican peso,AE,United Arab Emirates,false,0.9185,0.289,0.289,0.9387
+MXN,Mexican peso,GB,United Kingdom,false,1.1684,0.4049,0.4049,
+MXN,Mexican peso,NA,North America,true,0.4602,0.0626,0.0626,
+MXN,Mexican peso,AFRICA,Rest of Africa,true,0.4141,0.0736,0.0736,
+MXN,Mexican peso,APAC,Rest of Asia Pacific,true,1.3473,0.208,0.208,
+MXN,Mexican peso,CEE,Rest of Central & Eastern Europe,true,1.5829,0.3902,0.3902,
+MXN,Mexican peso,LATAM,Rest of Latin America,true,1.362,0.208,0.208,
+MXN,Mexican peso,MIDEAST,Rest of Middle East,true,0.6276,0.1675,0.1675,
+MXN,Mexican peso,WEUROPE,Rest of Western Europe,true,1.0896,0.3147,0.3147,
+MXN,Mexican peso,OTHER,Other,true,1.1117,0.1417,0.1417,
+ARS,Argentine peso,AR,Argentina,false,89.562,37.6798,37.6798,
+ARS,Argentine peso,BR,Brazil,false,90.5765,9.8547,9.8547,
+ARS,Argentine peso,CL,Chile,false,128.836,28.9845,28.9845,
+ARS,Argentine peso,CO,Colombia,false,18.1153,1.1594,1.1594,
+ARS,Argentine peso,EG,Egypt,false,93.33,5.2172,5.2172,94.1995
+ARS,Argentine peso,FR,France,false,124.4883,43.4767,43.4767,
+ARS,Argentine peso,DE,Germany,false,197.819,79.7073,79.7073,
+ARS,Argentine peso,HK,Hong Kong,false,106.0832,37.6798,37.6798,
+ARS,Argentine peso,HU,Hungary,false,124.6332,50.7228,50.7228,
+ARS,Argentine peso,IN,India,false,17.1008,2.0289,2.0289,44.0564
+ARS,Argentine peso,ID,Indonesia,false,59.5631,36.2306,36.2306,197.0944
+ARS,Argentine peso,IL,Israel,false,51.1576,7.6809,7.6809,
+ARS,Argentine peso,IT,Italy,false,115.1625,43.4767,43.4767,
+ARS,Argentine peso,MY,Malaysia,false,124.6332,20.2891,20.2891,60.5775
+ARS,Argentine peso,MX,Mexico,false,44.2013,12.3184,12.3184,
+ARS,Argentine peso,NL,Netherlands,false,231.441,72.4612,72.4612,
+ARS,Argentine peso,NG,Nigeria,false,74.7799,9.7098,9.7098,108.6918
+ARS,Argentine peso,PK,Pakistan,false,68.5483,14.4922,14.4922,108.6918
+ARS,Argentine peso,PE,Peru,false,101.8804,28.9845,28.9845,
+ARS,Argentine peso,PL,Poland,false,53.0415,17.6805,17.6805,
+ARS,Argentine peso,QA,Qatar,false,49.4185,17.3906,17.3906,
+ARS,Argentine peso,RO,Romania,false,124.6332,42.0274,42.0274,
+ARS,Argentine peso,RU,Russia,false,116.2277,57.9689,57.9689,
+ARS,Argentine peso,SA,Saudi Arabia,false,72.6061,15.5067,15.5067,86.6636
+ARS,Argentine peso,SG,Singapore,false,106.0832,23.1875,23.1875,
+ARS,Argentine peso,ZA,South Africa,false,54.9256,11.0141,11.0141,28.9845
+ARS,Argentine peso,ES,Spain,false,102.4963,28.9845,28.9845,
+ARS,Argentine peso,TR,Turkey,false,15.7965,1.3043,1.3043,
+ARS,Argentine peso,AE,United Arab Emirates,false,72.3163,22.7528,22.7528,73.9104
+ARS,Argentine peso,GB,United Kingdom,false,91.9967,31.8829,31.8829,
+ARS,Argentine peso,NA,North America,true,36.2306,4.9274,4.9274,
+ARS,Argentine peso,AFRICA,Rest of Africa,true,32.6075,5.7969,5.7969,
+ARS,Argentine peso,APAC,Rest of Asia Pacific,true,106.0832,16.3762,16.3762,
+ARS,Argentine peso,CEE,Rest of Central & Eastern Europe,true,124.6332,30.7235,30.7235,
+ARS,Argentine peso,LATAM,Rest of Latin America,true,107.2425,16.3762,16.3762,
+ARS,Argentine peso,MIDEAST,Rest of Middle East,true,49.4185,13.1879,13.1879,
+ARS,Argentine peso,WEUROPE,Rest of Western Europe,true,85.794,24.7817,24.7817,
+ARS,Argentine peso,OTHER,Other,true,87.5331,11.159,11.159,
+COP,Colombian peso,AR,Argentina,false,227.5361,95.7271,95.7271,
+COP,Colombian peso,BR,Brazil,false,230.1133,25.0363,25.0363,
+COP,Colombian peso,CL,Chile,false,327.3132,73.6363,73.6363,
+COP,Colombian peso,CO,Colombia,false,46.0227,2.9455,2.9455,
+COP,Colombian peso,EG,Egypt,false,237.1088,13.2545,13.2545,239.3179
+COP,Colombian peso,FR,France,false,316.2678,110.4544,110.4544,
+COP,Colombian peso,DE,Germany,false,502.5675,202.4997,202.4997,
+COP,Colombian peso,HK,Hong Kong,false,269.5087,95.7272,95.7272,
+COP,Colombian peso,HU,Hungary,false,316.636,128.8634,128.8634,
+COP,Colombian peso,IN,India,false,43.4454,5.1545,5.1545,111.9271
+COP,Colombian peso,ID,Indonesia,false,151.3225,92.0453,92.0453,500.7266
+COP,Colombian peso,IL,Israel,false,129.968,19.5136,19.5136,
+COP,Colombian peso,IT,Italy,false,292.5753,110.4544,110.4544,
+COP,Colombian peso,MY,Malaysia,false,316.636,51.5454,51.5454,153.8998
+COP,Colombian peso,MX,Mexico,false,112.2953,31.2954,31.2954,
+COP,Colombian peso,NL,Netherlands,false,587.9856,184.0907,184.0907,
+COP,Colombian peso,NG,Nigeria,false,189.9816,24.6681,24.6681,276.136
+COP,Colombian peso,PK,Pakistan,false,174.1498,36.8181,36.8181,276.136
+COP,Colombian peso,PE,Peru,false,258.8315,73.6363,73.6363,
+COP,Colombian peso,PL,Poland,false,134.7543,44.9181,44.9181,
+COP,Colombian peso,QA,Qatar,false,125.5498,44.1818,44.1818,
+COP,Colombian peso,RO,Romania,false,316.636,106.7725,106.7725,
+COP,Colombian peso,RU,Russia,false,295.2814,147.2725,147.2725,
+COP,Colombian peso,SA,Saudi Arabia,false,184.4589,39.3954,39.3954,220.1724
+COP,Colombian peso,SG,Singapore,false,269.5087,58.909,58.909,
+COP,Colombian peso,ZA,South Africa,false,139.5407,27.9818,27.9818,73.6363
+COP,Colombian peso,ES,Spain,false,260.3962,73.6363,73.6363,
+COP,Colombian peso,TR,Turkey,false,40.1318,3.3136,3.3136,
+COP,Colombian peso,AE,United Arab Emirates,false,183.7225,57.8045,57.8045,187.7725
+COP,Colombian peso,GB,United Kingdom,false,233.7215,80.9999,80.9999,
+COP,Colombian peso,NA,North America,true,92.0453,12.5182,12.5182,
+COP,Colombian peso,AFRICA,Rest of Africa,true,82.8408,14.7273,14.7273,
+COP,Colombian peso,APAC,Rest of Asia Pacific,true,269.5087,41.6045,41.6045,
+COP,Colombian peso,CEE,Rest of Central & Eastern Europe,true,316.636,78.0544,78.0544,
+COP,Colombian peso,LATAM,Rest of Latin America,true,272.4542,41.6045,41.6045,
+COP,Colombian peso,MIDEAST,Rest of Middle East,true,125.5498,33.5045,33.5045,
+COP,Colombian peso,WEUROPE,Rest of Western Europe,true,217.9634,62.959,62.959,
+COP,Colombian peso,OTHER,Other,true,222.3815,28.35,28.35,
+AED,UAE dirham,AR,Argentina,false,0.2269,0.0955,0.0955,
+AED,UAE dirham,BR,Brazil,false,0.2295,0.025,0.025,
+AED,UAE dirham,CL,Chile,false,0.3264,0.0734,0.0734,
+AED,UAE dirham,CO,Colombia,false,0.0459,0.0029,0.0029,
+AED,UAE dirham,EG,Egypt,false,0.2364,0.0132,0.0132,0.2386
+AED,UAE dirham,FR,France,false,0.3154,0.1101,0.1101,
+AED,UAE dirham,DE,Germany,false,0.5012,0.2019,0.2019,
+AED,UAE dirham,HK,Hong Kong,false,0.2688,0.0955,0.0955,
+AED,UAE dirham,HU,Hungary,false,0.3157,0.1284,0.1284,
+AED,UAE dirham,IN,India,false,0.0433,0.0051,0.0051,0.1116
+AED,UAE dirham,ID,Indonesia,false,0.1509,0.0918,0.0918,0.4993
+AED,UAE dirham,IL,Israel,false,0.1296,0.0195,0.0195,
+AED,UAE dirham,IT,Italy,false,0.2918,0.1101,0.1101,
+AED,UAE dirham,MY,Malaysia,false,0.3157,0.0514,0.0514,0.1535
+AED,UAE dirham,MX,Mexico,false,0.112,0.0312,0.0312,
+AED,UAE dirham,NL,Netherlands,false,0.5863,0.1836,0.1836,
+AED,UAE dirham,NG,Nigeria,false,0.1894,0.0246,0.0246,0.2754
+AED,UAE dirham,PK,Pakistan,false,0.1737,0.0367,0.0367,0.2754
+AED,UAE dirham,PE,Peru,false,0.2581,0.0734,0.0734,
+AED,UAE dirham,PL,Poland,false,0.1344,0.0448,0.0448,
+AED,UAE dirham,QA,Qatar,false,0.1252,0.044,0.044,
+AED,UAE dirham,RO,Romania,false,0.3157,0.1064,0.1064,
+AED,UAE dirham,RU,Russia,false,0.2945,0.1469,0.1469,
+AED,UAE dirham,SA,Saudi Arabia,false,0.1839,0.0393,0.0393,0.2196
+AED,UAE dirham,SG,Singapore,false,0.2688,0.0588,0.0588,
+AED,UAE dirham,ZA,South Africa,false,0.1391,0.0279,0.0279,0.0734
+AED,UAE dirham,ES,Spain,false,0.2597,0.0734,0.0734,
+AED,UAE dirham,TR,Turkey,false,0.04,0.0033,0.0033,
+AED,UAE dirham,AE,United Arab Emirates,false,0.1832,0.0576,0.0576,0.1872
+AED,UAE dirham,GB,United Kingdom,false,0.233,0.0808,0.0808,
+AED,UAE dirham,NA,North America,true,0.0918,0.0125,0.0125,
+AED,UAE dirham,AFRICA,Rest of Africa,true,0.0826,0.0147,0.0147,
+AED,UAE dirham,APAC,Rest of Asia Pacific,true,0.2688,0.0415,0.0415,
+AED,UAE dirham,CEE,Rest of Central & Eastern Europe,true,0.3157,0.0778,0.0778,
+AED,UAE dirham,LATAM,Rest of Latin America,true,0.2717,0.0415,0.0415,
+AED,UAE dirham,MIDEAST,Rest of Middle East,true,0.1252,0.0334,0.0334,
+AED,UAE dirham,WEUROPE,Rest of Western Europe,true,0.2174,0.0628,0.0628,
+AED,UAE dirham,OTHER,Other,true,0.2218,0.0283,0.0283,
+SAR,Saudi riyal,AR,Argentina,false,0.2315,0.0974,0.0974,
+SAR,Saudi riyal,BR,Brazil,false,0.2342,0.0255,0.0255,
+SAR,Saudi riyal,CL,Chile,false,0.3331,0.0749,0.0749,
+SAR,Saudi riyal,CO,Colombia,false,0.0468,0.003,0.003,
+SAR,Saudi riyal,EG,Egypt,false,0.2413,0.0135,0.0135,0.2435
+SAR,Saudi riyal,FR,France,false,0.3218,0.1124,0.1124,
+SAR,Saudi riyal,DE,Germany,false,0.5114,0.2061,0.2061,
+SAR,Saudi riyal,HK,Hong Kong,false,0.2742,0.0973,0.0973,
+SAR,Saudi riyal,HU,Hungary,false,0.3222,0.1311,0.1311,
+SAR,Saudi riyal,IN,India,false,0.0442,0.0052,0.0052,0.1139
+SAR,Saudi riyal,ID,Indonesia,false,0.154,0.0937,0.0937,0.5095
+SAR,Saudi riyal,IL,Israel,false,0.1322,0.0199,0.0199,
+SAR,Saudi riyal,IT,Italy,false,0.2977,0.1124,0.1124,
+SAR,Saudi riyal,MY,Malaysia,false,0.3222,0.0524,0.0524,0.1566
+SAR,Saudi riyal,MX,Mexico,false,0.1143,0.0318,0.0318,
+SAR,Saudi riyal,NL,Netherlands,false,0.5983,0.1873,0.1873,
+SAR,Saudi riyal,NG,Nigeria,false,0.1933,0.0251,0.0251,0.281
+SAR,Saudi riyal,PK,Pakistan,false,0.1772,0.0375,0.0375,0.281
+SAR,Saudi riyal,PE,Peru,false,0.2634,0.0749,0.0749,
+SAR,Saudi riyal,PL,Poland,false,0.1371,0.0457,0.0457,
+SAR,Saudi riyal,QA,Qatar,false,0.1278,0.045,0.045,
+SAR,Saudi riyal,RO,Romania,false,0.3222,0.1086,0.1086,
+SAR,Saudi riyal,RU,Russia,false,0.3005,0.1499,0.1499,
+SAR,Saudi riyal,SA,Saudi Arabia,false,0.1877,0.0401,0.0401,0.224
+SAR,Saudi riyal,SG,Singapore,false,0.2742,0.0599,0.0599,
+SAR,Saudi riyal,ZA,South Africa,false,0.142,0.0285,0.0285,0.0749
+SAR,Saudi riyal,ES,Spain,false,0.265,0.0749,0.0749,
+SAR,Saudi riyal,TR,Turkey,false,0.0408,0.0034,0.0034,
+SAR,Saudi riyal,AE,United Arab Emirates,false,0.1869,0.0588,0.0588,0.1911
+SAR,Saudi riyal,GB,United Kingdom,false,0.2378,0.0824,0.0824,
+SAR,Saudi riyal,NA,North America,true,0.0937,0.0127,0.0127,
+SAR,Saudi riyal,AFRICA,Rest of Africa,true,0.0843,0.015,0.015,
+SAR,Saudi riyal,APAC,Rest of Asia Pacific,true,0.2742,0.0423,0.0423,
+SAR,Saudi riyal,CEE,Rest of Central & Eastern Europe,true,0.3222,0.0794,0.0794,
+SAR,Saudi riyal,LATAM,Rest of Latin America,true,0.2772,0.0423,0.0423,
+SAR,Saudi riyal,MIDEAST,Rest of Middle East,true,0.1278,0.0341,0.0341,
+SAR,Saudi riyal,WEUROPE,Rest of Western Europe,true,0.2218,0.0641,0.0641,
+SAR,Saudi riyal,OTHER,Other,true,0.2263,0.0288,0.0288,
+AUD,Australian dollar,AR,Argentina,false,0.0804,0.034,0.034,
+AUD,Australian dollar,BR,Brazil,false,0.0813,0.0088,0.0088,
+AUD,Australian dollar,CL,Chile,false,0.1156,0.026,0.026,
+AUD,Australian dollar,CO,Colombia,false,0.0163,0.0012,0.0012,
+AUD,Australian dollar,EG,Egypt,false,0.0837,0.0047,0.0047,0.0846
+AUD,Australian dollar,FR,France,false,0.1117,0.039,0.039,
+AUD,Australian dollar,DE,Germany,false,0.1775,0.0715,0.0715,
+AUD,Australian dollar,HK,Hong Kong,false,0.0952,0.0341,0.0341,
+AUD,Australian dollar,HU,Hungary,false,0.1117,0.0454,0.0454,
+AUD,Australian dollar,IN,India,false,0.0153,0.0018,0.0018,0.0395
+AUD,Australian dollar,ID,Indonesia,false,0.0535,0.0325,0.0325,0.1768
+AUD,Australian dollar,IL,Israel,false,0.0459,0.0069,0.0069,
+AUD,Australian dollar,IT,Italy,false,0.1032,0.0389,0.0389,
+AUD,Australian dollar,MY,Malaysia,false,0.1117,0.0182,0.0182,0.0543
+AUD,Australian dollar,MX,Mexico,false,0.0396,0.0112,0.0112,
+AUD,Australian dollar,NL,Netherlands,false,0.2077,0.065,0.065,
+AUD,Australian dollar,NG,Nigeria,false,0.0671,0.0087,0.0087,0.0975
+AUD,Australian dollar,PK,Pakistan,false,0.0615,0.013,0.013,0.0975
+AUD,Australian dollar,PE,Peru,false,0.0913,0.026,0.026,
+AUD,Australian dollar,PL,Poland,false,0.0474,0.0158,0.0158,
+AUD,Australian dollar,QA,Qatar,false,0.0443,0.0154,0.0154,
+AUD,Australian dollar,RO,Romania,false,0.1117,0.0376,0.0376,
+AUD,Australian dollar,RU,Russia,false,0.1043,0.052,0.052,
+AUD,Australian dollar,SA,Saudi Arabia,false,0.0649,0.0139,0.0139,0.0778
+AUD,Australian dollar,SG,Singapore,false,0.0952,0.021,0.021,
+AUD,Australian dollar,ZA,South Africa,false,0.0493,0.0099,0.0099,0.026
+AUD,Australian dollar,ES,Spain,false,0.0919,0.026,0.026,
+AUD,Australian dollar,TR,Turkey,false,0.0142,0.0012,0.0012,
+AUD,Australian dollar,AE,United Arab Emirates,false,0.0649,0.0205,0.0205,0.0662
+AUD,Australian dollar,GB,United Kingdom,false,0.0824,0.0286,0.0286,
+AUD,Australian dollar,NA,North America,true,0.0325,0.0044,0.0044,
+AUD,Australian dollar,AFRICA,Rest of Africa,true,0.0293,0.0052,0.0052,
+AUD,Australian dollar,APAC,Rest of Asia Pacific,true,0.0952,0.0148,0.0148,
+AUD,Australian dollar,CEE,Rest of Central & Eastern Europe,true,0.1117,0.0275,0.0275,
+AUD,Australian dollar,LATAM,Rest of Latin America,true,0.0961,0.0147,0.0147,
+AUD,Australian dollar,MIDEAST,Rest of Middle East,true,0.0443,0.0117,0.0117,
+AUD,Australian dollar,WEUROPE,Rest of Western Europe,true,0.0769,0.0222,0.0222,
+AUD,Australian dollar,OTHER,Other,true,0.0784,0.01,0.01,
+MYR,Malaysian ringgit,AR,Argentina,false,0.2492,0.1048,0.1048,
+MYR,Malaysian ringgit,BR,Brazil,false,0.252,0.0274,0.0274,
+MYR,Malaysian ringgit,CL,Chile,false,0.3584,0.0806,0.0806,
+MYR,Malaysian ringgit,CO,Colombia,false,0.0504,0.0032,0.0032,
+MYR,Malaysian ringgit,EG,Egypt,false,0.2596,0.0145,0.0145,0.2621
+MYR,Malaysian ringgit,FR,France,false,0.3463,0.121,0.121,
+MYR,Malaysian ringgit,DE,Germany,false,0.5503,0.2217,0.2217,
+MYR,Malaysian ringgit,HK,Hong Kong,false,0.2951,0.1049,0.1049,
+MYR,Malaysian ringgit,HU,Hungary,false,0.3467,0.1412,0.1412,
+MYR,Malaysian ringgit,IN,India,false,0.0476,0.0056,0.0056,0.1226
+MYR,Malaysian ringgit,ID,Indonesia,false,0.1657,0.1008,0.1008,0.5483
+MYR,Malaysian ringgit,IL,Israel,false,0.1423,0.0214,0.0214,
+MYR,Malaysian ringgit,IT,Italy,false,0.3204,0.121,0.121,
+MYR,Malaysian ringgit,MY,Malaysia,false,0.3467,0.0564,0.0564,0.1685
+MYR,Malaysian ringgit,MX,Mexico,false,0.123,0.0343,0.0343,
+MYR,Malaysian ringgit,NL,Netherlands,false,0.6439,0.2016,0.2016,
+MYR,Malaysian ringgit,NG,Nigeria,false,0.208,0.027,0.027,0.3024
+MYR,Malaysian ringgit,PK,Pakistan,false,0.1907,0.0403,0.0403,0.3024
+MYR,Malaysian ringgit,PE,Peru,false,0.2834,0.0806,0.0806,
+MYR,Malaysian ringgit,PL,Poland,false,0.1476,0.0492,0.0492,
+MYR,Malaysian ringgit,QA,Qatar,false,0.1375,0.0484,0.0484,
+MYR,Malaysian ringgit,RO,Romania,false,0.3467,0.117,0.117,
+MYR,Malaysian ringgit,RU,Russia,false,0.3233,0.1613,0.1613,
+MYR,Malaysian ringgit,SA,Saudi Arabia,false,0.202,0.0431,0.0431,0.2411
+MYR,Malaysian ringgit,SG,Singapore,false,0.2951,0.0646,0.0646,
+MYR,Malaysian ringgit,ZA,South Africa,false,0.1528,0.0306,0.0306,0.0806
+MYR,Malaysian ringgit,ES,Spain,false,0.2851,0.0806,0.0806,
+MYR,Malaysian ringgit,TR,Turkey,false,0.0439,0.0036,0.0036,
+MYR,Malaysian ringgit,AE,United Arab Emirates,false,0.2012,0.0633,0.0633,0.2056
+MYR,Malaysian ringgit,GB,United Kingdom,false,0.256,0.0887,0.0887,
+MYR,Malaysian ringgit,NA,North America,true,0.1008,0.0137,0.0137,
+MYR,Malaysian ringgit,AFRICA,Rest of Africa,true,0.0907,0.0161,0.0161,
+MYR,Malaysian ringgit,APAC,Rest of Asia Pacific,true,0.2951,0.0456,0.0456,
+MYR,Malaysian ringgit,CEE,Rest of Central & Eastern Europe,true,0.3467,0.0855,0.0855,
+MYR,Malaysian ringgit,LATAM,Rest of Latin America,true,0.2983,0.0456,0.0456,
+MYR,Malaysian ringgit,MIDEAST,Rest of Middle East,true,0.1375,0.0367,0.0367,
+MYR,Malaysian ringgit,WEUROPE,Rest of Western Europe,true,0.2387,0.0689,0.0689,
+MYR,Malaysian ringgit,OTHER,Other,true,0.2435,0.031,0.031,
+PEN,Peruvian sol,AR,Argentina,false,0.2056,0.0865,0.0865,
+PEN,Peruvian sol,BR,Brazil,false,0.2079,0.0226,0.0226,
+PEN,Peruvian sol,CL,Chile,false,0.2958,0.0665,0.0665,
+PEN,Peruvian sol,CO,Colombia,false,0.0416,0.0027,0.0027,
+PEN,Peruvian sol,EG,Egypt,false,0.2143,0.012,0.012,0.2162
+PEN,Peruvian sol,FR,France,false,0.2858,0.0998,0.0998,
+PEN,Peruvian sol,DE,Germany,false,0.4541,0.183,0.183,
+PEN,Peruvian sol,HK,Hong Kong,false,0.2435,0.0865,0.0865,
+PEN,Peruvian sol,HU,Hungary,false,0.2861,0.1164,0.1164,
+PEN,Peruvian sol,IN,India,false,0.0393,0.0047,0.0047,0.1011
+PEN,Peruvian sol,ID,Indonesia,false,0.1367,0.0832,0.0832,0.4525
+PEN,Peruvian sol,IL,Israel,false,0.1174,0.0176,0.0176,
+PEN,Peruvian sol,IT,Italy,false,0.2644,0.0998,0.0998,
+PEN,Peruvian sol,MY,Malaysia,false,0.2861,0.0466,0.0466,0.1391
+PEN,Peruvian sol,MX,Mexico,false,0.1015,0.0283,0.0283,
+PEN,Peruvian sol,NL,Netherlands,false,0.5313,0.1663,0.1663,
+PEN,Peruvian sol,NG,Nigeria,false,0.1717,0.0223,0.0223,0.2495
+PEN,Peruvian sol,PK,Pakistan,false,0.1574,0.0333,0.0333,0.2495
+PEN,Peruvian sol,PE,Peru,false,0.2339,0.0665,0.0665,
+PEN,Peruvian sol,PL,Poland,false,0.1218,0.0406,0.0406,
+PEN,Peruvian sol,QA,Qatar,false,0.1134,0.04,0.04,
+PEN,Peruvian sol,RO,Romania,false,0.2861,0.0964,0.0964,
+PEN,Peruvian sol,RU,Russia,false,0.2668,0.1331,0.1331,
+PEN,Peruvian sol,SA,Saudi Arabia,false,0.1667,0.0356,0.0356,0.1989
+PEN,Peruvian sol,SG,Singapore,false,0.2435,0.0532,0.0532,
+PEN,Peruvian sol,ZA,South Africa,false,0.1261,0.0253,0.0253,0.0665
+PEN,Peruvian sol,ES,Spain,false,0.2353,0.0665,0.0665,
+PEN,Peruvian sol,TR,Turkey,false,0.0363,0.003,0.003,
+PEN,Peruvian sol,AE,United Arab Emirates,false,0.166,0.0522,0.0522,0.1697
+PEN,Peruvian sol,GB,United Kingdom,false,0.2112,0.0732,0.0732,
+PEN,Peruvian sol,NA,North America,true,0.0832,0.0113,0.0113,
+PEN,Peruvian sol,AFRICA,Rest of Africa,true,0.0749,0.0133,0.0133,
+PEN,Peruvian sol,APAC,Rest of Asia Pacific,true,0.2435,0.0376,0.0376,
+PEN,Peruvian sol,CEE,Rest of Central & Eastern Europe,true,0.2861,0.0705,0.0705,
+PEN,Peruvian sol,LATAM,Rest of Latin America,true,0.2462,0.0376,0.0376,
+PEN,Peruvian sol,MIDEAST,Rest of Middle East,true,0.1134,0.0303,0.0303,
+PEN,Peruvian sol,WEUROPE,Rest of Western Europe,true,0.197,0.0569,0.0569,
+PEN,Peruvian sol,OTHER,Other,true,0.2009,0.0256,0.0256,
+CLP,Chilean peso,AR,Argentina,false,54.5645,22.956,22.956,
+CLP,Chilean peso,BR,Brazil,false,55.1826,6.0039,6.0039,
+CLP,Chilean peso,CL,Chile,false,78.4917,17.6584,17.6584,
+CLP,Chilean peso,CO,Colombia,false,11.0365,0.7063,0.7063,
+CLP,Chilean peso,EG,Egypt,false,56.8601,3.1785,3.1785,57.3899
+CLP,Chilean peso,FR,France,false,75.8429,26.4876,26.4876,
+CLP,Chilean peso,DE,Germany,false,120.5188,48.5607,48.5607,
+CLP,Chilean peso,HK,Hong Kong,false,64.6298,22.9559,22.9559,
+CLP,Chilean peso,HU,Hungary,false,75.9312,30.9022,30.9022,
+CLP,Chilean peso,IN,India,false,10.4185,1.2361,1.2361,26.8408
+CLP,Chilean peso,ID,Indonesia,false,36.2881,22.073,22.073,120.0773
+CLP,Chilean peso,IL,Israel,false,31.1671,4.6795,4.6795,
+CLP,Chilean peso,IT,Italy,false,70.1614,26.4876,26.4876,
+CLP,Chilean peso,MY,Malaysia,false,75.9312,12.3609,12.3609,36.9061
+CLP,Chilean peso,MX,Mexico,false,26.9291,7.5048,7.5048,
+CLP,Chilean peso,NL,Netherlands,false,141.0025,44.1461,44.1461,
+CLP,Chilean peso,NG,Nigeria,false,45.5587,5.9156,5.9156,66.2191
+CLP,Chilean peso,PK,Pakistan,false,41.7622,8.8292,8.8292,66.2191
+CLP,Chilean peso,PE,Peru,false,62.0694,17.6584,17.6584,
+CLP,Chilean peso,PL,Poland,false,32.3148,10.7716,10.7716,
+CLP,Chilean peso,QA,Qatar,false,30.1076,10.5951,10.5951,
+CLP,Chilean peso,RO,Romania,false,75.9312,25.6047,25.6047,
+CLP,Chilean peso,RU,Russia,false,70.8103,35.3169,35.3169,
+CLP,Chilean peso,SA,Saudi Arabia,false,44.2344,9.4473,9.4473,52.7987
+CLP,Chilean peso,SG,Singapore,false,64.6298,14.1267,14.1267,
+CLP,Chilean peso,ZA,South Africa,false,33.4627,6.7102,6.7102,17.6584
+CLP,Chilean peso,ES,Spain,false,62.4447,17.6584,17.6584,
+CLP,Chilean peso,TR,Turkey,false,9.6238,0.7946,0.7946,
+CLP,Chilean peso,AE,United Arab Emirates,false,44.0578,13.8619,13.8619,45.029
+CLP,Chilean peso,GB,United Kingdom,false,56.0478,19.4243,19.4243,
+CLP,Chilean peso,NA,North America,true,22.073,3.0019,3.0019,
+CLP,Chilean peso,AFRICA,Rest of Africa,true,19.8657,3.5317,3.5317,
+CLP,Chilean peso,APAC,Rest of Asia Pacific,true,64.6298,9.977,9.977,
+CLP,Chilean peso,CEE,Rest of Central & Eastern Europe,true,75.9312,18.7179,18.7179,
+CLP,Chilean peso,LATAM,Rest of Latin America,true,65.3362,9.977,9.977,
+CLP,Chilean peso,MIDEAST,Rest of Middle East,true,30.1076,8.0346,8.0346,
+CLP,Chilean peso,WEUROPE,Rest of Western Europe,true,52.2689,15.098,15.098,
+CLP,Chilean peso,OTHER,Other,true,53.3285,6.7985,6.7985,
+SGD,Singapore dollar,AR,Argentina,false,0.0791,0.0333,0.0333,
+SGD,Singapore dollar,BR,Brazil,false,0.08,0.0087,0.0087,
+SGD,Singapore dollar,CL,Chile,false,0.1138,0.0256,0.0256,
+SGD,Singapore dollar,CO,Colombia,false,0.016,0.001,0.001,
+SGD,Singapore dollar,EG,Egypt,false,0.0825,0.0046,0.0046,0.0832
+SGD,Singapore dollar,FR,France,false,0.11,0.0384,0.0384,
+SGD,Singapore dollar,DE,Germany,false,0.1748,0.0704,0.0704,
+SGD,Singapore dollar,HK,Hong Kong,false,0.0937,0.0334,0.0334,
+SGD,Singapore dollar,HU,Hungary,false,0.1101,0.0447,0.0447,
+SGD,Singapore dollar,IN,India,false,0.0151,0.0018,0.0018,0.0389
+SGD,Singapore dollar,ID,Indonesia,false,0.0526,0.032,0.032,0.1741
+SGD,Singapore dollar,IL,Israel,false,0.0452,0.0068,0.0068,
+SGD,Singapore dollar,IT,Italy,false,0.1018,0.0384,0.0384,
+SGD,Singapore dollar,MY,Malaysia,false,0.1101,0.0179,0.0179,0.0535
+SGD,Singapore dollar,MX,Mexico,false,0.0391,0.0109,0.0109,
+SGD,Singapore dollar,NL,Netherlands,false,0.2045,0.064,0.064,
+SGD,Singapore dollar,NG,Nigeria,false,0.0661,0.0086,0.0086,0.096
+SGD,Singapore dollar,PK,Pakistan,false,0.0606,0.0128,0.0128,0.096
+SGD,Singapore dollar,PE,Peru,false,0.09,0.0256,0.0256,
+SGD,Singapore dollar,PL,Poland,false,0.0468,0.0156,0.0156,
+SGD,Singapore dollar,QA,Qatar,false,0.0437,0.0154,0.0154,
+SGD,Singapore dollar,RO,Romania,false,0.1101,0.0371,0.0371,
+SGD,Singapore dollar,RU,Russia,false,0.1027,0.0512,0.0512,
+SGD,Singapore dollar,SA,Saudi Arabia,false,0.0641,0.0137,0.0137,0.0766
+SGD,Singapore dollar,SG,Singapore,false,0.0937,0.0205,0.0205,
+SGD,Singapore dollar,ZA,South Africa,false,0.0485,0.0097,0.0097,0.0256
+SGD,Singapore dollar,ES,Spain,false,0.0905,0.0256,0.0256,
+SGD,Singapore dollar,TR,Turkey,false,0.014,0.0012,0.0012,
+SGD,Singapore dollar,AE,United Arab Emirates,false,0.0639,0.0201,0.0201,0.0653
+SGD,Singapore dollar,GB,United Kingdom,false,0.0812,0.0282,0.0282,
+SGD,Singapore dollar,NA,North America,true,0.032,0.0044,0.0044,
+SGD,Singapore dollar,AFRICA,Rest of Africa,true,0.0288,0.0051,0.0051,
+SGD,Singapore dollar,APAC,Rest of Asia Pacific,true,0.0937,0.0145,0.0145,
+SGD,Singapore dollar,CEE,Rest of Central & Eastern Europe,true,0.1101,0.0271,0.0271,
+SGD,Singapore dollar,LATAM,Rest of Latin America,true,0.0947,0.0145,0.0145,
+SGD,Singapore dollar,MIDEAST,Rest of Middle East,true,0.0437,0.0117,0.0117,
+SGD,Singapore dollar,WEUROPE,Rest of Western Europe,true,0.0758,0.0219,0.0219,
+SGD,Singapore dollar,OTHER,Other,true,0.0773,0.0099,0.0099,
