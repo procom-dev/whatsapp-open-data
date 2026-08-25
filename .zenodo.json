@@ -1,0 +1,41 @@
+{
+  "title": "WhatsApp Business Platform Open Data",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "description": "<p>Dated, sourced reference data for the WhatsApp Business Platform, in three parts: (1) Meta's per-message WhatsApp Business API rate card - 38 markets and regions in each of the 16 currencies Meta publishes, plus volume-tier thresholds and rates; (2) current WhatsApp product limits (group and community size, broadcast lists, message length, media and file sizes, forwarding, calls, linked devices, Business-app limits); (3) a change ledger of every recorded pricing change since 2019, with provenance and the figures before and after.</p><p>Provided as JSON (each file an envelope carrying its own licence, attribution, source and verification date) and CSV. Compiled and published by WhaTools (https://wha.tools); the underlying facts are Meta's and WhatsApp's own published figures. Also served live, CORS-open, at https://wha.tools/api/data.</p>",
+  "creators": [
+    { "name": "WhaTools", "affiliation": "procom.dev" }
+  ],
+  "keywords": [
+    "WhatsApp",
+    "WhatsApp Business API",
+    "messaging",
+    "pricing",
+    "telecommunications",
+    "rate card",
+    "limits"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/procom-dev/whatsapp-open-data",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://wha.tools/api/data",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://wha.tools/whatsapp-api-pricing",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://wha.tools/whatsapp-limits",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

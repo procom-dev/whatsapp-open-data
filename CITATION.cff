@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link back to wha.tools."
+title: WhatsApp Business Platform Open Data
+abstract: >-
+  Dated, sourced reference data for the WhatsApp Business Platform: Meta's
+  per-message WhatsApp Business API rate card (38 markets/regions in 16
+  currencies, plus volume tiers), current WhatsApp product limits, and a
+  pricing-change ledger since 2019. JSON and CSV, under CC BY 4.0.
+type: dataset
+authors:
+  - name: WhaTools
+    website: "https://wha.tools"
+license: CC-BY-4.0
+url: "https://github.com/procom-dev/whatsapp-open-data"
+repository-code: "https://github.com/procom-dev/whatsapp-open-data"
+keywords:
+  - WhatsApp
+  - WhatsApp Business API
+  - messaging
+  - pricing
+  - telecommunications
+  - rate card
+  - limits

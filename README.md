@@ -34,6 +34,14 @@ when its numbers were last checked against the upstream source.
 - **Kaggle**: <https://www.kaggle.com/datasets/procomdev/whatsapp-business-platform-open-data>
 - **Live JSON API** (CORS-open): <https://wha.tools/api/data>
 
+## Citation
+
+Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff) (GitHub
+shows a "Cite this repository" button from it). Each tagged release is archived
+on Zenodo, which mints a versioned DOI plus a permanent "concept" DOI covering
+all versions — cite the concept DOI to always point at the latest. The DOI badge
+is added here after the first release.
+
 ## Licence & attribution
 
 Released under **CC BY 4.0** (see [`LICENSE`](LICENSE)). The licence covers
