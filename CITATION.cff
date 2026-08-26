@@ -10,6 +10,10 @@ type: dataset
 authors:
   - name: WhaTools
     website: "https://wha.tools"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22103231
+    description: Concept DOI (always resolves to the latest version)
 license: CC-BY-4.0
 url: "https://github.com/procom-dev/whatsapp-open-data"
 repository-code: "https://github.com/procom-dev/whatsapp-open-data"

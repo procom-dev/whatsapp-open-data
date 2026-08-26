@@ -1,5 +1,7 @@
 # WhatsApp Business Platform — open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22103231.svg)](https://doi.org/10.5281/zenodo.22103231)
+
 Dated, sourced reference data for the WhatsApp Business Platform, published under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by
 [WhaTools](https://wha.tools). This repository mirrors the datasets served live
@@ -36,11 +38,14 @@ when its numbers were last checked against the upstream source.
 
 ## Citation
 
-Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff) (GitHub
-shows a "Cite this repository" button from it). Each tagged release is archived
-on Zenodo, which mints a versioned DOI plus a permanent "concept" DOI covering
-all versions — cite the concept DOI to always point at the latest. The DOI badge
-is added here after the first release.
+Cite this dataset with its DOI:
+
+> WhaTools. *WhatsApp Business Platform Open Data*. Zenodo. https://doi.org/10.5281/zenodo.22103231
+
+That's the concept DOI — it always resolves to the latest version; each tagged
+release also gets its own version DOI. Machine-readable citation metadata is in
+[`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button from
+it), and the archived record on Zenodo reads [`.zenodo.json`](.zenodo.json).
 
 ## Licence & attribution
 
