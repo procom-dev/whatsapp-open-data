@@ -1,5 +1,5 @@
 area,id,label,value,applies_to,note
-"Groups, communities & broadcasts",group-size,Members in a group,"1,024 members",all,"The official group size limit in 2026, admins included: up from 512 in 2022 and 256 before that. It is the same on Android, iPhone and WhatsApp Web."
+"Groups, communities & broadcasts",group-size,Members in a group,"1,024 members",all,"The official group size limit in 2026, admins included: up from 512 in 2022 and 256 before that. It is the same on Android, iPhone and WhatsApp Web. A 1,500-member limit started rolling out in November 2026 and reaches accounts gradually; until yours has it, the cap is 1,024."
 "Groups, communities & broadcasts",community-groups,Groups in a community,100 groups,all,Plus the automatic announcement group that reaches every member.
 "Groups, communities & broadcasts",community-members,Members in a community,"2,000 members",all,Counted across all of the community’s groups combined.
 "Groups, communities & broadcasts",broadcast-list,Recipients in a broadcast list,256 recipients,all,Only contacts who have your number saved will receive a broadcast.
